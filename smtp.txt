@@ -1,0 +1,8 @@
+MAIL_MAILER=smtp
+MAIL_HOST=parameter-x.com
+MAIL_PORT=465
+MAIL_USERNAME=info@parameter-x.com
+MAIL_PASSWORD="xus^ygzp2qdj?jNy"
+MAIL_ENCRYPTION=ssl
+MAIL_FROM_ADDRESS="info@parameter-x.com"
+MAIL_FROM_NAME="${APP_NAME}"
